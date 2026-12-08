@@ -57,6 +57,19 @@
         <a href="https://github.com/SpectreAH?tab=repositories" target="_blank"><img alt="Numpy"
                         src="https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&logoColor=fff">
         </a>
+        <!-- PyTorch -->
+        <a href="https://github.com/SpectreAH?tab=repositories" target="_blank"><img alt="PyTorch"
+                        src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white">
+        </a>
+        <!-- TensorFlow -->
+        <a href="https://github.com/SpectreAH?tab=repositories" target="_blank"><img alt="TensorFlow"
+                        src="https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&logoColor=white">
+        </a>
+        <!-- Hugging Face -->
+        <a href="https://github.com/SpectreAH?tab=repositories" target="_blank"><img alt="Hugging Face"
+                        src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=000">
+        </a>
+
 </p>
 
 <!-- Details Section -->
@@ -109,8 +122,8 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/SpectreAH/Data-Wrangling-Preprocessing-PHD-and-MOOC-Dataset">
-<img width='49%' align="center"src="https://github-readme-stats-three-theta-55.vercel.app/api/pin/?username=SpectreAH&repo=Data-Wrangling-Preprocessing-PHD-and-MOOC-Dataset&border_color=0B0BFF&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=0B0BFF" />
+<a href="https://github.com/SpectreAH/NLP_Transformers_TPs">
+<img width='49%' align="center" src="https://github-readme-stats-three-theta-55.vercel.app/api/pin/?username=SpectreAH&repo=NLP_Transformers_TPs&border_color=0B0BFF&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=0B0BFF" />
 </a>
 <span>&nbsp;</span>
 <a href="https://github.com/SpectreAH/Text-Mining-and-NLP-with-Doctoral-Dissertations">
