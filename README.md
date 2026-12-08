@@ -11,9 +11,11 @@
 <p align="center">
         <!-- Intro -->
         <samp>
-                「 I'm a Data Scientist from <b>France</b> 」
+                「 I'm an AI engineering student at <b>CY Tech</b>, France 」
                 <br>
-                「 Focused on improving my passion in data analysis and machine learning</b> 」
+                「 Working on <b>LLMs, RAG and AI agents</b>, deep learning and data science 」
+                <br>
+                「 Looking for a 6-month internship from <b>May 2027</b> 」
                 <br>
                 <br>
         </samp>
